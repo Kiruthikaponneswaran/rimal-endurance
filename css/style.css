@@ -67,9 +67,7 @@ nav a:hover{border-color:var(--line)}nav a[aria-current]{color:var(--head);borde
 .steps li{counter-increment:s;border-top:2px solid var(--green);padding-top:1.2rem}
 .steps li::before{content:counter(s);font:500 2rem/1 Newsreader,serif;color:var(--brass)}.steps h3{margin:.6rem 0 .4rem}.steps p{color:var(--muted)}
 /* venues */
-
 .place{--img:linear-gradient(#0000,#0000);min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;padding:1.6rem;color:#fff;border-radius:6px;background:linear-gradient(to top,#0e2f2af0 10%,#0e2f2a33 75%),var(--img) center/cover,linear-gradient(160deg,#2f6256,#0e2f2a)}
-
 .place small{color:var(--brass-l);font-weight:500}.place h3{margin:.2rem 0 .4rem}.place p{color:#e3e8e2}
 /* lists */
 .rows>div{display:grid;grid-template-columns:1fr 2fr;gap:2rem;padding:1.6rem 0;border-top:1px solid var(--line)}.rows>div:last-child{border-bottom:1px solid var(--line)}
@@ -105,7 +103,7 @@ dialog{background:var(--white);color:var(--ink)}
 .chips{display:flex;gap:.5rem}.chips button{font:500 .9rem "Public Sans",sans-serif;padding:.5rem 1.1rem;border:1px solid var(--line);border-radius:99px;background:var(--white);color:var(--ink);cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}[data-theme=dark] .chips button[aria-pressed=true]{background:var(--brass-l);border-color:var(--brass-l);color:#0e2f2a}
 .race .meta{display:flex;flex-direction:column;align-items:flex-end;gap:.6rem}
-.skip{position:absolute;left:-999px;top:0}.skip:focus{left:1rem;top:1rem;z-index:30;background:var(--white);color:var(--ink);padding:.7rem 1.1rem;border:2px solid var(--brass)}
+.skip{position:absolute;inset-inline-start:1rem;top:0;transform:translateY(-300%)}.skip:focus{transform:none;top:1rem;z-index:30;background:var(--white);color:var(--ink);padding:.7rem 1.1rem;border:2px solid var(--brass)}
 @media print{header,footer,.hero .actions,.tools,.btn{display:none!important}body{background:#fff;color:#000}.hero{background:#fff;color:#000}}
 
 /* hero video, drifting contour fallback, photo strip, film */
