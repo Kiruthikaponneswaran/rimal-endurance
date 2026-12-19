@@ -25,7 +25,7 @@ assets/videos/ride1.mp4 appears in the "Watch the ride" section on the home page
 assets/images/gallery1.jpg to gallery5.jpg fill the "From the desert" section (gallery1 is the large one; landscape photos, 1600 px wide). An empty slot shows its file name.
 
 ## New features
-**Settings to change first** (top of js/extras.js): `whatsapp` (currently 971553155369, digits only), `fee` (entry fee, AED), `currency`. If you use the Node server, set `FEE_AED` to the same fee.
+**Settings to change first** (top of js/extras.js): `whatsapp`, `fee` (entry fee, AED), `currency`. If you use the Node server, set `FEE_AED` to the same fee.
 
 - **WhatsApp**: floating button on every page; opens a chat with a prefilled message.
 - **Weather**: home page, live conditions and a 4-day forecast for Al Wathba, Liwa and Al Qudra (Open-Meteo, no key needed).
